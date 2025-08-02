@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    color: #333;
+    margin: auto;
+    background-image: url("images/DRKKF.jpg");
+    background-attachment: fixed;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+}
+
+
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.feed {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.post {
+    background: white;
+    padding: 15px;
+    width: 700px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.slider {
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+    height: auto;
+}
+
+.slider div {
+    width: 100%;
+    height:auto;
+    display: none;
+    object-fit: cover;
+}
+
+.slider div.active{
+    display: block;
+    height:auto;
+}
+.slider div img{
+    height: auto;
+}
+.slider div video{
+    background-color: #000000;
+    height: auto;
+}
+
+button.prev, button.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.4);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+button.prev { left:  10px; }
+button.next { right: 10px; }
+header {
+    background: #004080;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+  }
+  header h2 {
+    margin: 0;
+    color: red;
+  }
+  header P {
+    color: yellow;
+  }
+  header img {
+    width: 70px;
+    height:70px;
+  }
+  nav {
+    background: #003366;
+    padding: 10px;
+    text-align: center;
+    width: 100%;
+  }
+  nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }

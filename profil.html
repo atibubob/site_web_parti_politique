@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profil Membre</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f5f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #004080;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #004080;
+    }
+
+    .profile-info, .cotisations {
+      margin-top: 30px;
+    }
+
+    .profile-info input, .profile-info select {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .profile-info button {
+      padding: 10px 20px;
+      background-color: #004080;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .profile-info button:hover {
+      background-color: #0066cc;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #e6f0ff;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      padding: 20px;
+      background: #004080;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Profil de Membre</h1>
+  </header>
+
+  <main>
+    <section class="profile-info">
+      <h2>Informations personnelles</h2>
+      <form action="modifier_profil.php" method="POST">
+        <label>Nom complet :</label>
+        <input type="text" name="nom" value="Jean Kabasele" required>
+
+        <label>Email :</label>
+        <input type="email" name="email" value="jean.kabasele@email.com" required>
+
+        <label>Téléphone :</label>
+        <input type="tel" name="telephone" value="+243 89 123 4567" required>
+
+        <label>Type de membre :</label>
+        <select name="type">
+          <option value="SIMPLE">SIMPLE (50$/mois)</option>
+          <option value="STANDARD" selected>STANDARD (100$/mois)</option>
+          <option value="VIP">VIP (500$/mois)</option>
+        </select>
+
+        <label>Adresse :</label>
+        <input type="text" name="adresse" value="Kinshasa, Gombe">
+
+        <button type="submit">Mettre à jour</button>
+      </form>
+      <h2>carte de membre</h2>
+      <p>Etant que membre de notre partis vous avez droit a votre carte de membres illustre ci dessous :</p>
+      <img src="images/IMG-20250616-WA0006.jpg" alt="" width="400px" height="200px">
+      <p>pour avoir cette carte il suffit que vous cliquez sur le button ma carte ci dessous</p>
+    </section>
+
+    <section class="cotisations">
+      <h2>Mes cotisations</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Mois</th>
+            <th>Montant</th>
+            <th>Statut</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mai 2025</td>
+            <td>100 $</td>
+            <td style="color: green;">Payé</td>
+          </tr>
+          <tr>
+            <td>Avril 2025</td>
+            <td>100 $</td>
+            <td style="color: green;">Payé</td>
+          </tr>
+          <tr>
+            <td>Juin 2025</td>
+            <td>100 $</td>
+            <td style="color: orange;">En attente</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Parti Progrès & Nation</p>
+  </footer>
+
+</body>
+</html>
